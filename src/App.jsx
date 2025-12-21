@@ -84,7 +84,7 @@ function App() {
 
   return (
     <div>
-      <SearchBar handleSearch={handleSearch} />
+      <SearchBar handleSearch={handleSearch} loader={isLoader} />
       <div className="container-galery">
         <Toaster position="top-right" />
         {data.length > 0 && (
