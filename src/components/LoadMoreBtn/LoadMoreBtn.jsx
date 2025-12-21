@@ -1,7 +1,10 @@
-const LoadMoreBtn = () => {
+import css from "./LoadMoreBtn.module.css";
+const LoadMoreBtn = ({ fetchMore }) => {
   return (
     <>
-      <p>LoadMoreBtn</p>
+      <button className={css.btn} type="submit" onClick={fetchMore}>
+        Load more
+      </button>
     </>
   );
 };
