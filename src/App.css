@@ -1,10 +1,5 @@
 #root {
-  /* max-width: 1280px; */
   width: 100%;
-  /* margin: 0 auto;
-  padding: 2rem; */
-  /* text-align: center; */
-  /* justify-content: center; */
 }
 
 @keyframes logo-spin {
@@ -22,14 +17,6 @@
   }
 }
 
-/* .card {
-  padding: 2em;
-}
-
-.read-the-docs {
-  color: #888;
-} */
-
 .container-galery {
   max-width: 1200px;
   display: flex;
@@ -38,7 +25,7 @@
   justify-content: center;
 }
 .load-more-wrapper {
-  min-height: 80px; /* 🔥 резерв */
+  min-height: 80px;
   display: flex;
   justify-content: center;
   align-items: center;
